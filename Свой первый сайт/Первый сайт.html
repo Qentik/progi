@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<style>
+    *,
+    *:after,
+    *:before {
+        box-sizing: border-box;
+        padding: 0;
+        margin: 0;
+        transition: .5s ease-in-out;
+     
+    }
+
+    body {
+        font-family: 'Open Sans', arial, sans-serif;
+    }
+
+    #back {
+        background: rgb(218, 248, 250);
+        padding-top: 300px;
+    }
+
+    img {
+        width: 100%;
+        margin-bottom: -4px;
+    }
+
+    ul {
+        list-style: none;
+    }
+
+    #menu {
+        float: right;
+    }
+
+    #menu li {
+        display: inline-block;
+        margin-right: 3.5em;
+        border: 2px solid rgb(80, 170, 164);
+        border-radius: 20px;
+        padding: 10px;
+        background: white;
+        color: rgb(48, 133, 128);
+    }
+
+    input {
+        padding: 10px;
+        border: 2px solid rgb(80, 170, 164);
+        border-radius: 20px;
+        outline: none;
+    }
+
+    #searchform button {
+        background: transparent;
+        border: none;
+        position: relative;
+        right: 30px;
+        color: rgb(48, 133, 128);
+        cursor: pointer;
+        font-size: 18px;
+    }
+
+    #searchform {
+        display: inline-block;
+        float: right;
+        margin-right: -1em;
+        padding: 0px;
+    }
+
+    #logo {
+        display: block;
+        float: left;
+        margin-left: 2.5em;
+        padding: 10px;
+        color: rgb(48, 133, 128);
+    }
+
+    nav {
+        padding: 40px;
+        background: rgb(218, 248, 250);
+    }
+
+    .nav-toggle {
+        display: none;
+        position: relative;
+        float: right;
+        width: 40px;
+        height: 40px;
+        margin-left: 20px;
+        background: rgb(147, 203, 218);
+        cursor: pointer;
+    }
+
+    .nav-toggle span {
+        display: block;
+        position: absolute;
+        top: 19px;
+        left: 8px;
+        right: 8px;
+        height: 2px;
+        background: rgb(255, 255, 255);
+    }
+
+    .nav-toggle span:before,
+    .nav-toggle span:after {
+        content: "";
+        position: absolute;
+        display: block;
+        left: 0;
+        width: 100%;
+        height: 2px;
+        background: rgb(255, 255, 255);
+    }
+
+    .nav-toggle span:before {
+        top: -10px;
+    }
+
+    .nav-toggle span:after {
+        bottom: -10px;
+    }
+
+    @media (max-width: 1090px) {
+        #logo {
+            margin-right: 1.3em;
+            margin-left: 10px;
+        }
+
+        #menu li {
+            margin-right: 2em;
+
+        }
+    }
+
+    @media (max-width: 895px) {
+        .nav-toggle {
+        display: block;
+        position: relative;
+        float: right;
+        width: 40px;
+        height: 40px;
+        margin-left: 20px;
+        background: rgb(147, 203, 218);
+        cursor: pointer;
+    }
+
+    .nav-toggle span {
+        display: block;
+        position: absolute;
+        top: 19px;
+        left: 8px;
+        right: 8px;
+        height: 2px;
+        background: rgb(255, 255, 255);
+    }
+
+    .nav-toggle span:before,
+    .nav-toggle span:after {
+        content: "";
+        position: absolute;
+        display: block;
+        left: 0;
+        width: 100%;
+        height: 2px;
+        background: rgb(255, 255, 255);
+    }
+
+    .nav-toggle span:before {
+        top: -10px;
+    }
+
+    .nav-toggle span:after {
+        bottom: -10px;
+    }
+
+        /* скрываем верхнее меню, отменяем обтекание, позиционируем его, сместив на высоту шапки сайта */
+        #menu {
+            max-height: 0;
+            background: white;
+            float: none;
+            position: absolute;
+            overflow: hidden;
+            top: 63px;
+            right: 0;
+            left: 0;
+            margin: 0;
+            padding: 0;
+            z-index: 3;
+        }
+
+    }
+</style>
+
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.4.0/css/font-awesome.css">
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div id="logo">LOGO</div>
+            <div class="nav-toggle"><span></span></div>
+            <form action="" method="GET" id="searchform">
+                <input type="text" placeholder="Искать на сайте...">
+                <button type="submit"><i class="fa fa-search"></i></button>
+            </form>
+            <ul id="menu">
+                <li><a>Блог</a></li>
+                <li><a>Портфолио</a></li>
+                <li><a>Об авторе</a></li>
+                <li><a>Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div id="back">
+        <img src="https://img-fotki.yandex.ru/get/3502/200418627.12d/0_1608f9_abca75e0_orig.png">
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,15 @@
+.head {
+  padding-bottom: 30px;
+}
+label,
+input[type=text] {
+  display: inline-block;
+  vertical-align: middle;
+}
+input:focus {
+  box-shadow: 0 0 0 0 rgba(207, 207, 207, 0) !important;
+}
+main {
+  background-color: #f7f7f7;
+  padding: 40px 0 40px 0;
+}
